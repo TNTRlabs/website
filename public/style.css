@@ -25,3 +25,14 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .back{color:var(--mute);text-decoration:none;font-size:.95rem;margin-top:32px}
 .back:hover{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.logo path{animation:none;stroke-dashoffset:0}.social span,.tile{transition:none}}
+
+/* home: each idea gets its own screen */
+.home{padding-top:0;padding-bottom:0}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:96px 0}
+.hero h1{margin-bottom:0}
+.home .statement{min-height:80svh;display:flex;align-items:center;justify-content:center;font-size:clamp(1.25rem,3vw,1.6rem);line-height:1.45;color:var(--ink);max-width:28ch}
+.home section{margin-top:0;padding:20vh 0}
+.home section h2{margin-bottom:40px}
+.home .grid{gap:20px}
+.home .tile{padding:28px 24px 72px}
+.home footer{padding:30vh 0 64px}
